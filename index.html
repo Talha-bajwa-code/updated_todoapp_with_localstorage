@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <div>
+      <h1>📝 Todo App</h1>
+      <p>Organize your tasks</p>
+    </div>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <!-- BODY -->
+  <div class="app-body">
+
+    <!-- FORM -->
+    <form id="taskForm" class="todo-form">
+      <input id="taskInput" type="text" placeholder="Enter your task..." />
+      <button id="taskSubmit" type="submit">Add</button>
+    </form>
+    <small id="formNote">Add a new task</small>
+
+    <!-- STATS -->
+    <div class="stats-row">
+      <span>Total Tasks: <b id="totalTasks">0</b></span>
+      <button id="clearAllBtn" class="clear-btn">Clear All</button>
+    </div>
+
+    <!-- LIST -->
+    <div id="taskContainer" class="task-list"></div>
+
+  </div>
+</div>
+
+<!-- DELETE MODAL -->
+<div class="modal" id="deleteModal">
+  <div class="modal-box">
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button id="cancelDeleteBtn" class="cancel-btn">Cancel</button>
+      <button id="confirmDeleteBtn" class="danger-btn">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="./main.mjs"></script>
+</body>
+</html>
